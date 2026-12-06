@@ -24,9 +24,7 @@ def copy_datetime_metadata(dng_path, jpg_path):
         EXIFTOOL_PATH,
         "-overwrite_original",
         "-TagsFromFile", str(dng_path),
-        "-DateTimeOriginal",
-        "-CreateDate",
-        "-ModifyDate",
+        "-all:all",
         str(jpg_path)
     ]
 
